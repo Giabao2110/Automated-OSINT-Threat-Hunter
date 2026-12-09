@@ -27,8 +27,9 @@ What `git blame` at `11a7fae` attributes to me:
 - `lambda_handler.py` (event parsing, stable verdict contract, structured logs),
   `analyzer.py` (heuristics, segment bundling, Bedrock call + fallback),
   `pipeline.py`, `cli.py`, `web_server.py` — all lines.
-- `collector.py` (GitHub code search: retry, rate-limit, pagination,
-  malformed-payload handling), `config.py`, `models.py`, `notifier.py` (SNS
+- `collector.py` (single-page GitHub code search with `per_page=5`;
+  reports rate-limit / `Retry-After` headers on 403/429 but does not retry
+  or paginate; malformed-payload handling), `config.py`, `models.py`, `notifier.py` (SNS
   best-effort) — all but 1–2 lines.
 - Tests: `test_analyzer.py`, `test_cli.py`, `test_collector.py`,
   `test_lambda_handler.py`; `Dockerfile`, `render.yaml`.
