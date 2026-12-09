@@ -18,3 +18,8 @@ env.json
 ~$*.xlsx
 *.m4a
 src/*.egg-info/
+
+# local SQLite files from the API
+*.db
+*.sqlite3
+venv/
