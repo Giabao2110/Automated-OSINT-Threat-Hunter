@@ -14,8 +14,14 @@ dependencies = []
 cybersentinel = "cybersentinel.cli:main"
 
 [project.optional-dependencies]
+api = [
+  "fastapi>=0.110",
+  "httpx>=0.27",
+]
 dev = [
   "pytest>=8.0",
+  "fastapi>=0.110",
+  "httpx>=0.27",
 ]
 
 [tool.setuptools]
